@@ -1,0 +1,40 @@
+
+========================================
+             AUTODRIVE AI V3
+           PERFORMANCE REPORT
+========================================
+
+PROJECT: Self-Driving Car Using
+         Reinforcement Learning
+
+ALGORITHM: Proximal Policy Optimization
+           (PPO)
+
+EVALUATION RESULTS
+----------------------------------------
+
+Total Episodes Tested: 20
+Successful Episodes: 20
+Failed Episodes: 0
+
+Total Obstacles Avoided: 375
+Average Avoidances Per Episode: 18.75
+
+Total Collisions: 0
+Overall Success Rate: 100.00%
+
+========================================
+               CONCLUSION
+========================================
+
+The trained PPO agent was evaluated in a
+2D simulated driving environment.
+
+The agent successfully avoided 375 obstacles
+across 20 episodes with zero recorded
+collisions.
+
+The results demonstrate successful obstacle
+avoidance during this simulation test.
+
+========================================
